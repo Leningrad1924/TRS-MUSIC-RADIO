@@ -71,6 +71,11 @@
 			legacy_lazy_load = no
 		}
 		spriteType = {
+			name = "GFX_Im_with_you"
+			texturefile = "gfx/album_covers/Im_with_you.png"
+			legacy_lazy_load = no
+		}
+		spriteType = {
 			name = "GFX_Sol_fa"
 			texturefile = "gfx/album_covers/Sol_fa.png"
 			legacy_lazy_load = no
@@ -83,11 +88,6 @@
 		spriteType = {
 			name = "GFX_Solanine"
 			texturefile = "gfx/album_covers/Solanine.png"
-			legacy_lazy_load = no
-		}
-		spriteType = {
-			name = "GFX_Landmark"
-			texturefile = "gfx/album_covers/Landmark.png"
 			legacy_lazy_load = no
 		}
 		spriteType = {

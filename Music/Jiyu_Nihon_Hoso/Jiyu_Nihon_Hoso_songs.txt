@@ -178,6 +178,14 @@ music = {
 	}
 }
 music = {
+	song = "Well_see_you_tomorrow"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
 	song = "Re_Re"
 	chance = {
 		modifier = {
@@ -195,14 +203,6 @@ music = {
 }
 music = {
 	song = "Solanine"
-	chance = {
-		modifier = {
-			factor = 1
-		}		
-	}
-}
-music = {
-	song = "Well_see_you_tomorrow"
 	chance = {
 		modifier = {
 			factor = 1

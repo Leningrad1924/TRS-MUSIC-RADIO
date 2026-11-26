@@ -210,3 +210,13 @@ music = {
 	file = "The_Man_Who_Sold_the_World.ogg"
 	volume = 0.65
 }
+music = {
+	name = "1015_Saturday_Night"
+	file = "1015_Saturday_Night.ogg"
+	volume = 0.65
+}
+music = {
+	name = "21st_Century_Schizoid_Man"
+	file = "21st_Century_Schizoid_Man.ogg"
+	volume = 0.65
+}

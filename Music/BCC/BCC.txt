@@ -288,30 +288,6 @@ music = {
 	}
 }
 music = {
-	song = "Eastern_Red"
-	chance = {
-		modifier = {
-			factor = 1
-		}		
-	}
-}
-music = {
-	song = "Songs_and_smiles"
-	chance = {
-		modifier = {
-			factor = 1
-		}		
-	}
-}
-music = {
-	song = "Internationale_CHI"
-	chance = {
-		modifier = {
-			factor = 1
-		}		
-	}
-}
-music = {
 	song = "Paradise"
 	chance = {
 		modifier = {

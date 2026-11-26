@@ -322,3 +322,19 @@ music = {
 		}		
 	}
 }
+music = {
+	song = "1015_Saturday_Night"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}
+music = {
+	song = "21st_Century_Schizoid_Man"
+	chance = {
+		modifier = {
+			factor = 1
+		}		
+	}
+}

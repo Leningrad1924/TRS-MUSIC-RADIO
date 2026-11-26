@@ -187,7 +187,7 @@ music = {
 	}
 }
 music = {
-	song = "Midnightride"
+	song = "Free_Bird"
 	chance = {
 		modifier = {
 			factor = 1
@@ -195,15 +195,7 @@ music = {
 	}
 }
 music = {
-	song = "All_I_Want_for_Christmas"
-	chance = {
-		modifier = {
-			factor = 1
-		}		
-	}
-}
-music = {
-	song = "Save_me_some_sugar"
+	song = "Sweet_Home_Alabama"
 	chance = {
 		modifier = {
 			factor = 1
